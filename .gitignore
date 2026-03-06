@@ -1,0 +1,5 @@
+node_modules
+tasks.json
+dist
+*.js
+!jest.config.js
